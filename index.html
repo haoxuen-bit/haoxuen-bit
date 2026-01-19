@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hearts"></div>
+<div id="sparkles"></div>
+<div id="balloons"></div>
+
+<audio id="bg-music" src="music/soft_music.mp3" loop autoplay></audio>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <img src="photo1.jpeg" class="main-img" alt="photo1">
+  <div class="overlay">
+    <h1 class="typewriter" data-text="Hey there, my pretty girl 💕"></h1>
+    <div class="typewriter" data-text="やあ、僕の可愛い人へ 💕"></div>
+    <p class="typewriter" data-text="This is one of my favorite moments with you."></p>
+    <p class="typewriter" data-text="これは君と過ごした大切な思い出の一つだよ。"></p>
+    <button class="next">Next →</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <img src="photo2.jpeg" class="main-img" alt="photo2">
+  <div class="overlay">
+    <h1 class="typewriter" data-text="Remember this? 🤍"></h1>
+    <div class="typewriter" data-text="覚えてる？ 🤍"></div>
+    <p class="typewriter" data-text="Every time I see this, I smile thinking of you."></p>
+    <p class="typewriter" data-text="これを見るたび、君のことを思い出して笑顔になるんだ。"></p>
+    <button class="next">Next →</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <img src="photo3.jpeg" class="main-img" alt="photo3">
+  <div class="overlay">
+    <h1 class="typewriter" data-text="Sunsets 🌅"></h1>
+    <div class="typewriter" data-text="夕日 🌅"></div>
+    <p class="typewriter" data-text="I would love to watch a lot of sunsets with you."></p>
+    <p class="typewriter" data-text="君とたくさん夕日を見られたら嬉しいな。"></p>
+    <button class="next">Next →</button>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <img src="photo4.jpeg" class="main-img" alt="photo4">
+  <div class="overlay">
+    <h1 class="typewriter" data-text="Memories 💖"></h1>
+    <div class="typewriter" data-text="思い出 💖"></div>
+    <p class="typewriter" data-text="Every memory with you is precious."></p>
+    <p class="typewriter" data-text="君との思い出はどれも大切だよ。"></p>
+    <button class="next">Next →</button>
+  </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+  <img src="photo5.jpeg" class="main-img" alt="photo5">
+  <div class="overlay">
+    <h1 class="typewriter" data-text="Will you be my Valentine? 💘"></h1>
+    <div class="typewriter" data-text="僕のバレンタインになってくれますか？"></div>
+    <button class="yes">Yes 💖</button>
+    <button class="no">No 🙈</button>
+    <p id="response"></p>
+  </div>
+</div>
+
+<!-- PAGE 6 - LETTER -->
+<div class="page" id="page6">
+  <div class="overlay letter-bg">
+    <h1 class="typewriter" data-text="君への手紙 💌"></h1>
+    <p class="typewriter" data-text="初めてHelloTalkで君に会ったとき、君は本当に美しいと思った。"></p>
+    <p class="typewriter" data-text="でも、その美しさだけじゃなく、話してみると優しくて温かい心に気づいたんだ。"></p>
+    <p class="typewriter" data-text="君は僕に話しかけてくれて、他の誰もしたことのないように、ずっと話を続けてくれた。"></p>
+    <p class="typewriter" data-text="最初はただのチャットだったのに、少しずつ心を開いて、信じられないくらい近く感じられるようになった。"></p>
+    <p class="typewriter" data-text="そして君は東京からわざわざ大阪まで来てくれて、一緒に過ごしてくれた。たくさんの場所を訪れ、一緒に笑ったね。"></p>
+    <p class="typewriter" data-text="君といると毎日が特別で、普通の瞬間も宝物のように感じられる。"></p>
+    <p class="typewriter" data-text="君の強さ、優しさ、そして努力する姿を見て、僕は何度も感動したし、心から誇りに思っている。"></p>
+    <p class="typewriter" data-text="もし疲れてしまうことがあっても、僕はいつも君のそばにいるよ。"></p>
+    <p class="typewriter" data-text="君の笑顔、君の声、君の存在すべてが、僕にとってかけがえのないものだ。"></p>
+    <p class="typewriter" data-text="これからも君と一緒に、たくさんの思い出を作っていきたい。ずっと一緒に歩んでいきたい。"></p>
+    <p class="typewriter" data-text="君に出会えて、本当に幸せだよ。心からありがとう。"></p>
+    <button class="next" id="letterNext">💖 Next →</button>
+  </div>
+</div>
+
+<!-- PAGE 7 - MAGICAL ENDING -->
+<div class="page" id="page7">
+  <div class="overlay letter-bg" style="background: linear-gradient(135deg, #ffb6c1, #ffe4e1);">
+    <h1 class="typewriter" data-text="I LOVE YOU 💖"></h1>
+    <p class="typewriter" data-text="大好きだよ"></p>
+    <button class="yes" id="finalBtn">✨ Click to celebrate ✨</button>
+    <div id="finalHearts"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
